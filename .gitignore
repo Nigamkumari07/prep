@@ -41,3 +41,6 @@ yarn-error.log*
 next-env.d.ts
 
 /lib/generated/prisma
+
+# Original Streamlit source (kept locally as reference)
+/services/ai-interviewer/

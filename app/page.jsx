@@ -123,7 +123,20 @@ export default function Home() {
         </div>
       </section>
 
-      {/*copy kro*/}
+          <div className="col-span-12 md:col-span-5">
+            <BentoCard
+              icon={<Bot size={20} className="text-amber-400" />}
+              title={<GrayTitle>AI Mock Interview</GrayTitle>}
+              desc="Practice with an AI interviewer, get role-specific questions, and receive a detailed scorecard with actionable feedback."
+            >
+              <Link href="/ai-interviewer" className="inline-flex mt-5">
+                <Button variant="gold" size="default">
+                  Start AI Interview
+                </Button>
+              </Link>
+            </BentoCard>
+          </div>
+            {/*copy kro*/}
       {/*ROLES*/}
       <section className="relative z-10 pb-28 max-w-5xl mx-auto px-6">
         <div className="text-center mb-16">
@@ -155,7 +168,7 @@ export default function Home() {
                 {role.perks.map((p) => (
                   <li key={p} className="flex gap-3 text-sm text-stone-400">
                     <span className="mt-0.5 min-w-4 h-4 rounded-full bg-amber-400/10 border border-amber-400/20 flex items-center justify-center text-xs text-amber-400">
-                      ✓
+                      âœ“
                     </span>
                     {p}
                   </li>
@@ -217,7 +230,7 @@ export default function Home() {
 
               <Link href="/explore" className="relative">
                 <Button variant="outline" size="hero">
-                  Browse Interviewers →
+                  Browse Interviewers â†’
                 </Button>
               </Link>
             </div>
