@@ -44,3 +44,5 @@ next-env.d.ts
 
 # Original Streamlit source (kept locally as reference)
 /services/ai-interviewer/
+
+!.env.example
